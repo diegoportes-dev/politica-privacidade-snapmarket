@@ -1,6 +1,7 @@
 # Política de Privacidade do Snap Market
 
 A política pública está em [`index.html`](./index.html), formatada como página responsiva para GitHub Pages.
+O logo oficial do aplicativo, usado no cabeçalho, está em [`assets/snapmarket-icon.png`](./assets/snapmarket-icon.png).
 
 ## Publicar no GitHub Pages
 
